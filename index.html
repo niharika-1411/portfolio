@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niharika Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+header{
+    background:linear-gradient(135deg,#007bff,#6610f2);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:white;
+    color:#007bff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+}
+
+section{
+    width:85%;
+    margin:auto;
+    padding:60px 0;
+}
+
+h2{
+    text-align:center;
+    color:#007bff;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#007bff;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+ul{
+    line-height:40px;
+    margin-left:30px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- Add your photo here -->
+    <img src="profile.jpg" class="profile">
+
+    <h1>GADDAPARA NIHARIKA REDDY</h1>
+
+    <p>B.Tech Data Science Student</p>
+
+    <p>Tirupati, Andhra Pradesh</p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certificates</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+I am a B.Tech Data Science student at Mohan Babu University with knowledge in Java, Python, SQL, HTML, CSS and JavaScript. I am interested in Data Analysis, Backend Development and applying technical skills to real-world problems.
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+<h3>B.Tech – Data Science</h3>
+<p>Mohan Babu University</p>
+<p>CGPA : 8.26</p>
+<p>2023 – 2027</p>
+</div>
+
+<div class="card">
+<h3>Intermediate</h3>
+<p>Sri Chaitanya Junior College</p>
+<p>71%</p>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>Prashanth English Medium High School</p>
+<p>96%</p>
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+<div class="skill">Java</div>
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Personal Portfolio Website</h3>
+<p>Developed a responsive website using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Simple Calculator</h3>
+<p>Calculator application with arithmetic operations and user-friendly interface.</p>
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2>Certifications</h2>
+
+<div class="card">
+<ul>
+<li>Java Programming MasterClass – Think Champ</li>
+<li>SQL – Coursera (University of Michigan)</li>
+<li>CORE PYTHON Course – TakeOff Group</li>
+<li>Python Full Stack Workshop – Think Champ</li>
+<li>Java Full Stack Workshop – Think Champ</li>
+</ul>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+<p>📞 +91 8309839909</p>
+<p>📧 niharika62157@gmail.com</p>
+
+<p>
+🔗
+<a href="https://www.linkedin.com/in/gaddapara-niharika-reddy-b357b0313" target="_blank">
+LinkedIn Profile
+</a>
+</p>
+
+<p>📍 Tirupati, Andhra Pradesh, India</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Gaddapara Niharika Reddy | Portfolio Website</p>
+</footer>
+
+<script>
+window.onload=function()
+{
+    alert("Welcome to Niharika's Portfolio Website");
+}
+</script>
+
+</body>
+</html>
